@@ -107,7 +107,6 @@ def get_daily_tilawah(user_id: str) -> dict:
         if row:
             return {"ayat_dibaca": row[0], "target_harian": row[1]}
 
-        # Ambil target terakhir user jika ada
         prev = conn.execute(
             "SELECT target_harian FROM daily_tilawah WHERE user_id = ? ORDER BY tanggal DESC LIMIT 1",
             (user_id,),
