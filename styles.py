@@ -7,14 +7,12 @@ def apply_custom_styles():
         <style>
         @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
 
-        /* Kanvas utama Ivory bersih */
         .stApp {
             background-color: #F8FAF9;
             color: #1E293B;
             font-family: 'Plus Jakarta Sans', sans-serif;
         }
 
-        /* Top Bar Brand Minimalis */
         .top-brand {
             display: flex;
             align-items: center;
@@ -41,7 +39,6 @@ def apply_custom_styles():
             font-weight: 600;
         }
 
-        /* Hero Card Lanjutkan Membaca (Inspirasi UI 1) */
         .hero-banner {
             background: linear-gradient(135deg, #064E3B 0%, #116A53 65%, #1B8A6B 100%);
             border-radius: 20px;
@@ -81,7 +78,6 @@ def apply_custom_styles():
             margin-top: 0.3rem;
         }
 
-        /* Kartu Ayah of the Day Emerald Penuh (Inspirasi UI 2) */
         .aotd-card {
             background: linear-gradient(160deg, #0D7A5F 0%, #065F46 100%);
             border-radius: 20px;
@@ -120,7 +116,6 @@ def apply_custom_styles():
             color: #FDE68A;
         }
 
-        /* Kartu Surah Minimalis dengan Badge Nomor Mint (Inspirasi UI 2) */
         .surah-card-box {
             background-color: #FFFFFF;
             border: 1px solid #E6ECE8;
@@ -167,7 +162,6 @@ def apply_custom_styles():
             font-weight: 700;
         }
 
-        /* Kartu Ayat Reader (Mode Per Ayat) */
         .quran-card {
             background-color: #FFFFFF;
             border: 1px solid #E7E2D8;
@@ -210,7 +204,6 @@ def apply_custom_styles():
             color: #334155;
         }
 
-        /* Halaman Mushaf Klasik Modern (Inspirasi UI 1 Kanan) */
         .mushaf-page {
             background-color: #FCF9F2;
             border: 1.5px solid #DFD3B9;
